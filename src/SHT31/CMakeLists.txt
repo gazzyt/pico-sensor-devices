@@ -1,0 +1,2 @@
+pico_simple_sensor_target(SHT31)
+target_link_libraries(sensor_SHT31 INTERFACE sensor_Wire)
