@@ -13,6 +13,8 @@ Arduino Code for various Sensors modified to work in the pico-c-sdk
 * PCF8575, 16 port I/O Expander
 * AT25Cx, EEPROM
 * PCA9548A, I2C Mux
+* BME680, Temperature, Atmospheric Pressure and Humidity
+* SHT31, Temperature and Humidity
 
 Feel free to issue PR's with additional devices.
 
@@ -42,12 +44,14 @@ To use the library, follow these steps, it will be similar to that you would hav
       sensor_ADS1X15
       sensor_AT24Cx
       sensor_BH1750
+      sensor_BME680
       sensor_BMP085
       sensor_DHT22
       sensor_INA226
       sensor_PCF8563
       sensor_PCF8575
       sensor_PCF8591
+      sensor_SHT31
       sensor_VEML6070
     )
    ```
@@ -56,12 +60,14 @@ To use the library, follow these steps, it will be similar to that you would hav
    #include "sensor/ADS1X15.h"
    #include "sensor/AT24Cx.h"
    #include "sensor/BH1750.h"
+   #include "sensor/BME680.h"
    #include "sensor/BMP085.h"
    #include "sensor/DHT22.h"
    #include "sensor/INA226.h"
    #include "sensor/PCF8563.h"
    #include "sensor/PCF8575.h"
    #include "sensor/PCF8591.h"
+   #include "sensor/SHT31.h"
    #include "sensor/VEML6070.h"
    ```
 5. Look in the examples directory, cmake will give you the targets to run and code.
